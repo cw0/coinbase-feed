@@ -11,3 +11,5 @@ go run .
 ```
 
 Build with `go build .`.
+
+Deployed to the Pi cluster by Flux image automation.
